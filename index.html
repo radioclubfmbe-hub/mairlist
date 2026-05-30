@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>mAirList Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>mAirList Dashboard</h1>
+      <p>Frontend voor 2 stations</p>
+    </div>
+    <div id="clock">--:--:--</div>
+  </header>
+
+  <main>
+    <section class="card">
+      <div class="top">
+        <h2>Station 1</h2>
+        <span class="badge" id="s1mode">ASSIST</span>
+      </div>
+      <div class="now" id="s1now">Geen data</div>
+      <div class="meta" id="s1status">Wacht op data</div>
+
+      <div class="grid">
+        <div><span>Playlist</span><b id="s1pl">-</b></div>
+        <div><span>Timer</span><b id="s1timer">-</b></div>
+        <div><span>Encoder</span><b id="s1enc">-</b></div>
+        <div><span>Online</span><b id="s1on">-</b></div>
+      </div>
+
+      <div class="list" id="s1list"></div>
+
+      <div class="btns">
+        <button onclick="sendCmd('station1','PLAY')">PLAY</button>
+        <button onclick="sendCmd('station1','STOP')">STOP</button>
+        <button onclick="sendCmd('station1','AUTO')">AUTO</button>
+        <button onclick="sendCmd('station1','ASSIST')">ASSIST</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="top">
+        <h2>Station 2</h2>
+        <span class="badge" id="s2mode">ASSIST</span>
+      </div>
+      <div class="now" id="s2now">Geen data</div>
+      <div class="meta" id="s2status">Wacht op data</div>
+
+      <div class="grid">
+        <div><span>Playlist</span><b id="s2pl">-</b></div>
+        <div><span>Timer</span><b id="s2timer">-</b></div>
+        <div><span>Encoder</span><b id="s2enc">-</b></div>
+        <div><span>Online</span><b id="s2on">-</b></div>
+      </div>
+
+      <div class="list" id="s2list"></div>
+
+      <div class="btns">
+        <button onclick="sendCmd('station2','PLAY')">PLAY</button>
+        <button onclick="sendCmd('station2','STOP')">STOP</button>
+        <button onclick="sendCmd('station2','AUTO')">AUTO</button>
+        <button onclick="sendCmd('station2','ASSIST')">ASSIST</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
